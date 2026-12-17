@@ -20,7 +20,7 @@ h1{
 }
 
 .hero_h1{
-  width: 50%;
+  width: 70%;
 }
 
 h2{
@@ -49,6 +49,7 @@ img{
 }
 .btn{
   display: inline-block;
+  text-align: center;
   margin-top: 20px;
   padding: 15px 30px;
   background: linear-gradient(45deg,
@@ -60,6 +61,8 @@ img{
   indigo,
   violet
 );
+  font-weight: bold;
+  text-shadow: 1px 1px 2px black;
   border-radius: 8px;
 }
 
@@ -119,5 +122,17 @@ footer{
 }
 
 .btn:hover {
-  opacity: 0.8;
+  .btn{
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: linear-gradient(-45deg,
+  red,
+  orange,
+  yellow,
+  green,
+  blue,
+  indigo,
+  violet
+);
 }
