@@ -30,7 +30,6 @@ ul{
 img{
   width: 100%;
   height: auto;
-  object-fit: cover;
 }
 
 .hero{
@@ -38,15 +37,38 @@ img{
   background-image: url("Heroes.jpeg");
   background-size: cover;
   background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+  text-align: center;
 }
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+nav{
+  display: flex;
+  gap: 20px;
+}
+
 .card {
   background-color: lightskyblue;
   color: black;
   width: 280px;
   padding: 20px;
-  margin-bottom: 20px;
   border: 2px solid gold;
   border-radius: 10px;
+}
+
+.cards-container{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
 }
 
 main{
@@ -61,6 +83,6 @@ footer{
   text-align: center;
 }
 
-point:hover {
+.point:hover {
   color: lightskyblue;
 }
