@@ -27,6 +27,12 @@ ul{
   list-style: none;
 }
 
+.hero{
+  height: 400px;
+  background-image: url("Heroes.jpeg");
+  background-size: cover;
+  background-positon: center;
+}
 .card {
   background-color: lightskyblue;
   color: black;
