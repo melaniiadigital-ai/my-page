@@ -33,7 +33,7 @@ img{
 }
 
 .hero{
-  height: 400px;
+  height: 90vh;
   background-image: url("Heroes.jpeg");
   background-size: cover;
   background-position: center;
